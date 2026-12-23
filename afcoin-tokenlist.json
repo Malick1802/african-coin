@@ -1,0 +1,21 @@
+{
+  "name": "African Coin (AFCOIN) Official Token List",
+  "timestamp": "2026-12-23T16:00:00.000Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "logoURI": "https://raw.githubusercontent.com/Malick1802/african-coin/main/afcoin-logo-32x32.svg",
+  "keywords": ["african coin", "afcoin", "polygon", "erc20"],
+  "tokens": [
+    {
+      "chainId": 137,
+      "address": "0x74A20b2080319712AAC57a06968096e3b318C6A9",
+      "name": "African Coin",
+      "symbol": "AFCOIN",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/Malick1802/african-coin/main/afcoin-logo-32x32.svg"
+    }
+  ]
+}
